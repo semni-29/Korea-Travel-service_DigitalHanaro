@@ -14,8 +14,8 @@ goal = '경기도 가평군 청평면 대성강변길 14'
 def get_duration(start=start, goal=goal):
     # 주소에 geocoding 적용하는 함수를 작성.
     def get_location(loc) :
-        client_id = "ycfdin7ygm"
-        client_secret = "A94O1D3ZF5wtbRBkH6uFhHI6pR9xgGF1SweOvMWv"
+        client_id = ""
+        client_secret = ""
         url = f"https://naveropenapi.apigw.ntruss.com/map-geocode/v2/geocode?query=" \
                     + urllib.parse.quote(loc)
         
@@ -59,8 +59,8 @@ def get_duration(start=start, goal=goal):
         # waypoint는 최대 5개까지 입력 가능, 
         # 구분자로 |(pipe char) 사용하면 됨(x,y 좌표값으로 넣을 것)
         # waypoint 옵션을 다수 사용할 경우, 아래 함수 포맷을 바꿔서 사용 
-        client_id = "ycfdin7ygm"
-        client_secret = "A94O1D3ZF5wtbRBkH6uFhHI6pR9xgGF1SweOvMWv"
+        client_id = ""
+        client_secret = ""
         # start=/goal=/(waypoint=)/(option=) 순으로 request parameter 지정
         url = "https://naveropenapi.apigw.ntruss.com/map-direction-15/v1/driving?start="+start_pos[0]+','+start_pos[1]+"&goal="+goal_pos[0]+','+goal_pos[1]
         # url = "https://naveropenapi.apigw.ntruss.com/map-direction-15/v1/driving?start=127.1058342,37.359708&goal=129.075986,35.179470"
