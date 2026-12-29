@@ -58,8 +58,8 @@ def get_optimal_route(start_pos, goal_pos) :
     # waypoint는 최대 5개까지 입력 가능, 
     # 구분자로 |(pipe char) 사용하면 됨(x,y 좌표값으로 넣을 것)
     # waypoint 옵션을 다수 사용할 경우, 아래 함수 포맷을 바꿔서 사용 
-    client_id = "ycfdin7ygm"
-    client_secret = "A94O1D3ZF5wtbRBkH6uFhHI6pR9xgGF1SweOvMWv"
+    client_id = "your client id"
+    client_secret = "your client secret key"
     # start=/goal=/(waypoint=)/(option=) 순으로 request parameter 지정
     url = "https://naveropenapi.apigw.ntruss.com/map-direction-15/v1/driving?start="+start_pos[0]+','+start_pos[1]+"&goal="+goal_pos[0]+','+goal_pos[1]
     # url = "https://naveropenapi.apigw.ntruss.com/map-direction-15/v1/driving?start=127.1058342,37.359708&goal=129.075986,35.179470"
